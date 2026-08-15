@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Franck Muller Vanguard Smurfette — Limited to 88 numbered timepieces. Where playful heritage meets high-complication horology. Reserve yours now." />
+  <title>Franck Muller Vanguard Smurfette | Limited Edition</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f7a1c6'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-size='18' fill='%230b0b0b' font-family='serif'>FM</text></svg>" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-left">
+      <div class="nav-links">
+        <a href="#collection" id="nav-link-collection">Collection</a>
+        <a href="#heritage" id="nav-link-heritage">Heritage</a>
+        <a href="#craftsmanship" id="nav-link-craftsmanship">Craftsmanship</a>
+      </div>
+    </div>
+    <div class="nav-center">
+      <div class="nav-logo-container">
+        <div class="nav-logo-text">FRANCK MULLER</div>
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="nav-cta open-reserve-modal" id="nav-reserve-btn" aria-label="Open reservation modal">Reserve Now</button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero-bg">
+      <video class="bg-video" id="hero-video" autoplay loop muted playsinline aria-hidden="true">
+        <source src="/hero-video.mp4" type="video/mp4" />
+      </video>
+      <!-- Fallback image when no video -->
+      <div class="hero-video-fallback" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text-bg" aria-hidden="true">VANGUARD</div>
+      <div class="hero-details">
+        <h1 class="hero-title">A Masterpiece In<br /><span class="accent">Rose &amp; Diamonds</span></h1>
+        <p class="hero-subtitle">Where playful heritage meets high-complication horology.</p>
+        <div class="hero-cta-group">
+          <span class="limited-edition">No. 01 / 88</span>
+          <a class="primary-btn" id="hero-explore-btn" href="https://www.franckmuller.com/collections/vanguard" target="_blank" rel="noopener noreferrer">Explore Edition</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PRODUCT REVEAL SECTION
+  ═══════════════════════════════════════ -->
+  <section class="product-reveal" id="product-reveal" aria-label="Product reveal">
+    <div class="product-reveal-bg">
+      <img class="product-reveal-bg-img" src="/assets/photo/bg1.png" alt="Watch detail background" loading="lazy" />
+      <div class="product-reveal-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="product-reveal-content">
+      <div class="product-reveal-text-bg" aria-hidden="true">PRECISION</div>
+      <div class="product-reveal-watch-container">
+        <img class="product-reveal-watch" id="product-watch-img" src="/assets/photo/watch.png" alt="Franck Muller Vanguard Smurfette watch" />
+      </div>
+      <div class="product-reveal-details">
+        <h2 class="product-reveal-title">Crafted For<br /><span class="accent-gold">The Timeless</span></h2>
+        <p class="product-reveal-subtitle">32mm stainless steel. Self-winding Swiss movement. 75 meticulously assembled components — each one a testament to Franck Muller's uncompromising vision.</p>
+        <div class="product-reveal-cta-group">
+          <span class="edition-tag">V 32 SC AT FO</span>
+          <a class="secondary-btn" id="product-spec-btn" href="https://www.franckmuller.com/collections/vanguard/smurfette" target="_blank" rel="noopener noreferrer">View Specifications</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HERITAGE SECTION
+  ═══════════════════════════════════════ -->
+  <section class="heritage" id="heritage" aria-label="Brand heritage">
+    <div class="heritage-bg">
+      <img class="heritage-bg-img" src="/assets/photo/q1.png" alt="Heritage editorial photography" loading="lazy" />
+      <div class="heritage-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="heritage-content">
+      <div class="heritage-text">
+        <p class="heritage-eyebrow">Est. 1991 · Geneva, Switzerland</p>
+        <h2 class="heritage-title">Three Decades<br />of <em>Mastery</em></h2>
+        <div class="heritage-divider" aria-hidden="true"></div>
+        <p class="heritage-body">Founded in the watchmaking heartland of Geneva, Franck Muller has defined an era of uncompromising horological ambition. Every timepiece a manifesto. Every movement a revolution.</p>
+        <p class="heritage-body">The Smurfette Vanguard carries this legacy forward — where the timeless fuses with the unexpected, and art transcends function.</p>
+        <a class="heritage-link" href="https://www.franckmuller.com/maison" target="_blank" rel="noopener noreferrer" id="heritage-maison-link">Discover Our Maison →</a>
+      </div>
+      <div class="heritage-stats" aria-label="Heritage statistics">
+        <div class="heritage-stat">
+          <span class="heritage-stat-number">35+</span>
+          <span class="heritage-stat-label">Years of Innovation</span>
+        </div>
+        <div class="heritage-stat">
+          <span class="heritage-stat-number">1,200+</span>
+          <span class="heritage-stat-label">Calibres Created</span>
+        </div>
+        <div class="heritage-stat">
+          <span class="heritage-stat-number">40+</span>
+          <span class="heritage-stat-label">Global Boutiques</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       COLLECTION / ETHOS SECTION
+  ═══════════════════════════════════════ -->
+  <section class="ethos" id="collection" aria-label="Collection variants">
+    <div class="ethos-header">
+      <h2 class="ethos-section-title">THE COLLECTION</h2>
+    </div>
+
+    <div class="ethos-dynamic-bg" aria-hidden="true">
+      <img class="ethos-bg-img ethos-bg-bl active" src="/assets/photo/ethos-watch.png" alt="" />
+      <img class="ethos-bg-img ethos-bg-rs" src="/assets/photo/ethos-bg-rs.png" alt="" />
+    </div>
+
+    <div class="ethos-slider-container">
+      <!-- Variant BL -->
+      <div class="ethos-main variant-bl active" id="variant-bl" aria-label="Blue Guilloché Dial variant">
+        <div class="ethos-text-side">
+          <p class="ethos-variant-tag">REF: V 32 SC AT FO SMURFETTE (BL)</p>
+          <h2 class="ethos-alt-title">FRANCK MULLER<br />VANGUARD</h2>
+          <p class="ethos-alt-subtitle">BLUE GUILLOCHÉ DIAL · A NEW ERA OF HOROLOGY</p>
+          <div class="ethos-description">
+            <p>A striking 32mm stainless steel masterpiece featuring a stamped guilloché dial in vivid sun-pattern blue. Blending playful heritage with a self-winding movement and 38-hour power reserve.</p>
+          </div>
+          <div class="ethos-meta">
+            <span class="ethos-meta-item">32mm Stainless Steel</span>
+            <span class="ethos-meta-sep">·</span>
+            <span class="ethos-meta-item">Self-Winding</span>
+            <span class="ethos-meta-sep">·</span>
+            <span class="ethos-meta-item">Diamond Bezel</span>
+          </div>
+          <button class="ethos-next-btn" id="switch-to-rs" data-target="rs" aria-label="View Rose Pink Dial variant">
+            <span>RS</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="ethos-product-center">
+          <img class="ethos-watch-img" src="/assets/photo/ethos-watch.png" alt="Franck Muller Vanguard Blue Guilloché Dial" />
+        </div>
+      </div>
+
+      <!-- Variant RS -->
+      <div class="ethos-main variant-rs" id="variant-rs" aria-label="Rose Pink Dial variant">
+        <div class="ethos-text-side">
+          <p class="ethos-variant-tag">REF: V 32 SC AT FO SMURFETTE (RS)</p>
+          <h2 class="ethos-alt-title">FRANCK MULLER<br />VANGUARD</h2>
+          <p class="ethos-alt-subtitle">ROSE PINK DIAL · THE FEMININE MASTERPIECE</p>
+          <div class="ethos-description">
+            <p>A feminine masterpiece featuring a radiant pink dial and 75-component movement. Blending Smurfette's whimsical charm with intricate Côtes de Genève and perlage finishes.</p>
+          </div>
+          <div class="ethos-meta">
+            <span class="ethos-meta-item">32mm Stainless Steel</span>
+            <span class="ethos-meta-sep">·</span>
+            <span class="ethos-meta-item">75 Components</span>
+            <span class="ethos-meta-sep">·</span>
+            <span class="ethos-meta-item">Pavé Diamonds</span>
+          </div>
+          <button class="ethos-next-btn" id="switch-to-bl" data-target="bl" aria-label="View Blue Guilloché Dial variant">
+            <span>BL</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="ethos-product-center">
+          <img class="ethos-watch-img" src="/assets/photo/ethos-watch-rs.png" alt="Franck Muller Vanguard Rose Pink Dial" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CRAFTSMANSHIP / DISMANTLE SECTION
+  ═══════════════════════════════════════ -->
+  <section class="dismantle" id="craftsmanship" aria-label="Craftsmanship">
+    <div class="dismantle-container">
+      <div class="dismantle-header">
+        <p class="dismantle-eyebrow">The Architecture of Precision</p>
+        <h2 class="section-title">152 COMPONENTS.<br /><span class="accent">ONE SOUL.</span></h2>
+        <p class="section-subtitle">Every gear, spring, and jewel placed with absolute intent. This is the mechanical soul of the Vanguard — assembled by hand in Geneva.</p>
+      </div>
+      <canvas id="dismantle-canvas" aria-label="Watch component animation" role="img"></canvas>
+      <div class="dismantle-fallback" id="dismantle-fallback" aria-hidden="true">
+        <div class="dismantle-fallback-watch"></div>
+        <div class="dismantle-particles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SHOWCASE SECTION
+  ═══════════════════════════════════════ -->
+  <section class="showcase" id="showcase" aria-label="Showcase">
+    <div class="showcase-visual" aria-hidden="true">
+      <img class="showcase-bg-img" src="/assets/photo/z1.png" alt="Franck Muller Vanguard Smurfette diamond showcase" loading="lazy" />
+      <div class="showcase-gradient"></div>
+    </div>
+    <div class="showcase-text">
+      <p class="showcase-eyebrow">Limited to 88 Numbered Timepieces</p>
+      <h2 class="showcase-headline">Beyond<br /><em>Ordinary.</em></h2>
+      <p class="showcase-body">When three rows of pavé diamonds frame an impossible dial — this is what the world looks like at its most extraordinary.</p>
+      <a class="showcase-ig-link" id="showcase-ig-link" href="https://www.instagram.com/franckmuller/" target="_blank" rel="noopener noreferrer" aria-label="Follow Franck Muller on Instagram">
+        <svg class="ig-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        Follow @franckmuller
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer-top-rule" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <div class="footer-logo-text">FRANCK MULLER</div>
+          <p class="footer-tagline">Geneva · Est. 1991</p>
+          <p class="footer-address">Rue du Tourbillon 1, 1217 Meyrin,<br />Geneva, Switzerland</p>
+          <div class="footer-socials" aria-label="Social media links">
+            <a class="footer-social" href="https://www.instagram.com/franckmuller/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" id="footer-social-ig">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a class="footer-social" href="https://www.facebook.com/FranckMullerWatchland" target="_blank" rel="noopener noreferrer" aria-label="Facebook" id="footer-social-fb">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a class="footer-social" href="https://www.youtube.com/@FranckMuller" target="_blank" rel="noopener noreferrer" aria-label="YouTube" id="footer-social-yt">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Collections -->
+        <div class="footer-col">
+          <h5 class="footer-col-title">Collections</h5>
+          <ul class="footer-col-list">
+            <li><a href="https://www.franckmuller.com/collections/vanguard" target="_blank" rel="noopener noreferrer" id="footer-link-vanguard">Vanguard</a></li>
+            <li><a href="https://www.franckmuller.com/collections/master-banker" target="_blank" rel="noopener noreferrer" id="footer-link-banker">Master Banker</a></li>
+            <li><a href="https://www.franckmuller.com/collections/tourbillon" target="_blank" rel="noopener noreferrer" id="footer-link-tourbillon">Tourbillon</a></li>
+            <li><a href="https://www.franckmuller.com/collections/crazy-hours" target="_blank" rel="noopener noreferrer" id="footer-link-crazy">Crazy Hours</a></li>
+          </ul>
+        </div>
+
+        <!-- Maison -->
+        <div class="footer-col">
+          <h5 class="footer-col-title">Maison</h5>
+          <ul class="footer-col-list">
+            <li><a href="https://www.franckmuller.com/watchland" target="_blank" rel="noopener noreferrer" id="footer-link-watchland">Watchland</a></li>
+            <li><a href="https://www.franckmuller.com/maison" target="_blank" rel="noopener noreferrer" id="footer-link-heritage">Heritage</a></li>
+            <li><a href="https://www.franckmuller.com/savoir-faire" target="_blank" rel="noopener noreferrer" id="footer-link-savoir">Savoir-Faire</a></li>
+            <li><a href="https://www.franckmuller.com/news" target="_blank" rel="noopener noreferrer" id="footer-link-news">News</a></li>
+          </ul>
+        </div>
+
+        <!-- Boutiques -->
+        <div class="footer-col">
+          <h5 class="footer-col-title">Boutiques</h5>
+          <ul class="footer-col-list">
+            <li><a href="https://www.franckmuller.com/boutiques" target="_blank" rel="noopener noreferrer" id="footer-link-geneva">Geneva</a></li>
+            <li><a href="https://www.franckmuller.com/boutiques" target="_blank" rel="noopener noreferrer" id="footer-link-dubai">Dubai</a></li>
+            <li><a href="https://www.franckmuller.com/boutiques" target="_blank" rel="noopener noreferrer" id="footer-link-singapore">Singapore</a></li>
+            <li><a href="https://www.franckmuller.com/boutiques" target="_blank" rel="noopener noreferrer" id="footer-link-newyork">New York</a></li>
+          </ul>
+        </div>
+
+        <!-- Reserve Column -->
+        <div class="footer-col footer-col-reserve">
+          <h5 class="footer-col-title">Smurfette Edition</h5>
+          <p class="footer-col-desc">One of 88 numbered masterpieces. Reserve your place in horological history — before the edition closes forever.</p>
+          <button class="footer-reserve-btn open-reserve-modal" id="footer-reserve-btn" aria-label="Open reservation form">Reserve Your Piece</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-legal">© 2026 Franck Muller Watchland SA. All rights reserved. Franck Muller is a registered trademark.</p>
+        <div class="footer-bottom-links">
+          <a href="https://www.franckmuller.com/legal" target="_blank" rel="noopener noreferrer" id="footer-legal-link">Legal</a>
+          <a href="https://www.franckmuller.com/privacy" target="_blank" rel="noopener noreferrer" id="footer-privacy-link">Privacy</a>
+          <a href="https://www.franckmuller.com/contact" target="_blank" rel="noopener noreferrer" id="footer-contact-link">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════
+       RESERVATION MODAL
+  ═══════════════════════════════════════ -->
+  <div class="modal-overlay" id="reserve-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal-close" id="modal-close" aria-label="Close reservation modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <!-- Left Visual Panel -->
+      <div class="modal-left">
+        <img class="modal-watch-img" src="/assets/photo/z1.png" alt="Franck Muller Vanguard Smurfette" />
+        <div class="modal-left-overlay" aria-hidden="true"></div>
+        <div class="modal-left-text">
+          <p class="modal-left-tag">No. 01 / 88</p>
+          <h3 class="modal-left-title">Vanguard<br />Smurfette</h3>
+        </div>
+      </div>
+
+      <!-- Right Form Panel -->
+      <div class="modal-right">
+        <p class="modal-eyebrow">Private Reservation</p>
+        <h2 class="modal-title" id="modal-title">Secure Your <em>Piece</em></h2>
+        <p class="modal-subtitle">One of 88 numbered editions — reserve with confidence. Our maison will contact you within 48 hours.</p>
+
+        <form class="modal-form" id="reserve-form" name="reservation" method="POST" data-netlify="true" novalidate>
+          <input type="hidden" name="form-name" value="reservation" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="first-name">First Name</label>
+              <input class="form-input" type="text" id="first-name" name="first-name" placeholder="Your first name" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="last-name">Last Name</label>
+              <input class="form-input" type="text" id="last-name" name="last-name" placeholder="Your last name" required autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone / WhatsApp</label>
+            <input class="form-input" type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="variant">Preferred Variant</label>
+            <select class="form-input form-select" id="variant" name="variant" required>
+              <option value="" disabled selected>Select your variant</option>
+              <option value="BL">BL — Blue Guilloché Dial</option>
+              <option value="RS">RS — Rose Pink Dial</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-input form-textarea" id="message" name="message" rows="3" placeholder="Any questions or special requests..."></textarea>
+          </div>
+
+          <button class="form-submit-btn" type="submit" id="form-submit-btn">Submit Reservation</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
